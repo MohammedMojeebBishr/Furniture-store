@@ -1,55 +1,63 @@
 # 🪑 Furniture Store Website
 
-موقع متجر إلكتروني لبيع الأثاث المنزلي بتصميم عصري وواجهة سهلة الاستخدام.
+A modern online furniture store designed to showcase home furniture products through an attractive and user-friendly shopping experience.
 
 ---
 
-## 📌 نبذة عن المشروع
-هذا المشروع عبارة عن **متجر أثاث إلكتروني** تم تصميمه وبرمجته لعرض منتجات الأثاث بشكل احترافي مع واجهة مستخدم جذابة وسهلة التصفح.
+## 📌 Project Overview
 
-يهدف الموقع إلى:
-- عرض الأثاث بشكل منظم
-- تسهيل عملية تصفح المنتجات
-- تحسين تجربة المستخدم
-- تصميم متجاوب مع جميع الأجهزة
+This project is an **E-Commerce Furniture Store Website** designed and developed to present furniture products professionally with a clean, modern, and easy-to-navigate interface.
 
----
+The website aims to:
 
-## 💻 التقنيات المستخدمة
-- HTML
-- CSS
-- JavaScript
+* Display furniture products in an organized manner
+* Simplify product browsing and navigation
+* Enhance the overall user experience
+* Provide a fully responsive design across all devices
 
 ---
 
-## 🎨 المميزات
-- تصميم عصري وأنيق
-- واجهة سهلة الاستخدام
-- عرض المنتجات بشكل مرتب
-- متوافق مع الجوال والكمبيوتر
-- سرعة في الأداء
+## 💻 Technologies Used
+
+* HTML
+* CSS
+* JavaScript
 
 ---
 
-## 🛋️ أنواع المنتجات
-- غرف نوم
-- أثاث غرف المعيشة
-- طاولات وكراسي
-- مكاتب أثاث
-- ديكور منزلي
+## 🎨 Key Features
+
+* Modern and elegant design
+* User-friendly interface
+* Well-organized product display
+* Fully responsive for mobile and desktop devices
+* Fast and smooth performance
 
 ---
 
-## 👨‍💻 البرمجة والتصميم
-**محمد مجيب بشر**
+## 🛋️ Product Categories
+
+* Bedroom Furniture
+* Living Room Furniture
+* Tables & Chairs
+* Office Furniture
+* Home Decor
 
 ---
 
-## 📞 التواصل
-- 967+ 772062777
-- 967+ 782807337
+## 👨‍💻 Design & Development
+
+**Mohammed Mujeeb Bishr**
 
 ---
 
-## 🚀 ملاحظات
-قم بالنقر مرتين على ملف index.html لتشغيل المشروع.
+## 📞 Contact Information
+
+* +967 772062777
+* +967 782807337
+
+---
+
+## 🚀 Notes
+
+Double-click the **index.html** file to run the project locally.
